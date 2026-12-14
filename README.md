@@ -69,8 +69,8 @@ The important project folders, including `Assets/`, `Packages/`, and `ProjectSet
 
 ## Demo
 
-Add screenshots or a link to a demonstration video here when available.
-
+<img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/first%20unity.png"/>
+<img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/Screenshot%202024-10-09%20002138.png">
 ## License
 
 No license has been specified yet. Unless a license is added, the repository's code is not automatically granted permission for reuse.
