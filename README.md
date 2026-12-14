@@ -1,7 +1,7 @@
 # Wheelchair Simulation
 
 A Unity-based wheelchair simulation project.
-with bci
+with bci cognition
 ## Project Overview
 
 This project contains a 3D wheelchair scene developed in Unity. The Unity Editor screenshot shows a wheelchair model in the `SampleScene`, with a `WheelchairRoot` object in the scene hierarchy.
