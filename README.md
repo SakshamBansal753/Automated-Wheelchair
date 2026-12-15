@@ -70,7 +70,8 @@ The important project folders, including `Assets/`, `Packages/`, and `ProjectSet
 ## Demo
 
 
-[![Watch Demo](https://github.com/SakshamBansal753/Automated-Wheelchair/blob/main/record.jpeg)](https://github.com/SakshamBansal753/Automated-Wheelchair/blob/main/demo.mp4)
+<video src="https://github.com/SakshamBansal753/Automated-Wheelchair/blob/main/demo.mp4" controls width="1000">
+</video>
 <img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/first%20unity.png"/>
 <img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/Screenshot%202024-10-09%20002138.png">
 ## License
