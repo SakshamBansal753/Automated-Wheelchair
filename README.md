@@ -69,11 +69,13 @@ The important project folders, including `Assets/`, `Packages/`, and `ProjectSet
 
 ## Demo
 
-
-<video src="https://github.com/SakshamBansal753/Automated-Wheelchair/blob/main/demo.mp4" controls width="1000">
-</video>
 <img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/first%20unity.png"/>
 <img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/Screenshot%202024-10-09%20002138.png">
+
+
+[Click here to watch the wheelchair simulation](https://raw.githubusercontent.com/SakshamBansal753/Automated-Wheelchair/main/demo.mp4)
+
+
 ## License
 
 No license has been specified yet. Unless a license is added, the repository's code is not automatically granted permission for reuse.
