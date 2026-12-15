@@ -1,81 +1,260 @@
-# Wheelchair Simulation
 
-A Unity-based wheelchair simulation project.
-with bci cognition
-## Project Overview
+# 🦽 BCI-Based Automated Wheelchair Simulation
 
-This project contains a 3D wheelchair scene developed in Unity. The Unity Editor screenshot shows a wheelchair model in the `SampleScene`, with a `WheelchairRoot` object in the scene hierarchy.
+A Unity-based 3D wheelchair simulation integrating Brain-Computer Interface (BCI), cognitive intent recognition, and UDP communication to explore intelligent assistive mobility systems.
 
-The project also includes a `UDP_receiver` script, indicating that it contains a UDP-receiving component. The exact message format and sender-side implementation should be documented once finalized.
+## 🧠 Project Overview
 
-## Development Environment
+This project aims to develop a BCI-based automated wheelchair simulation that enables wheelchair movement through cognitive commands.
 
-- **Engine:** Unity 6
-- **Editor version shown:** `6000.0.28f1`
-- **Render pipeline/template:** Universal Render Pipeline (URP) Empty Template
-- **Main scene shown:** `SampleScene`
+The system explores the integration of brain-computer interface technology with a virtual wheelchair environment developed using Unity 6.
 
-## Project Contents
+An external BCI processing system can interpret the user's cognitive intentions, convert them into movement commands, and transmit them to Unity through UDP communication.
 
-The existing Unity project includes:
+The Unity environment receives these commands and uses them to control the virtual wheelchair.
 
-- `Assets/Scenes` — scene assets
-- `Assets/Settings` — project settings assets
-- `Assets/TutorialInfo` — template tutorial assets
-- `Assets/wheelchair` — wheelchair-related assets
-- `UDP_receiver` — UDP receiver script
-- Wheelchair-related C# scripts and Input System assets
-- `Packages` — Unity package manifest and package information
-- `ProjectSettings` — Unity project configuration
+## 🎯 Objectives
 
-Folder and asset names are kept as they exist in the Unity project.
+- Integrate Brain-Computer Interface technology with wheelchair simulation.
+- Explore cognitive intent recognition for wheelchair movement.
+- Establish real-time communication using UDP.
+- Develop a 3D wheelchair simulation using Unity.
+- Explore assistive mobility solutions for people with physical disabilities.
+- Create a modular architecture for future hardware integration.
 
-## Getting Started
+## 🏗️ System Architecture
 
-1. Clone or download this repository.
-2. Open **Unity Hub**.
-3. Select **Add** and choose the cloned project folder.
-4. Open the project using Unity `6000.0.28f1` (or a compatible Unity 6 version).
-5. Open the `SampleScene` from `Assets/Scenes` if it is not opened automatically.
-6. Press **Play** to run the scene.
+The proposed architecture consists of five major layers:
 
-Unity may take some time to import assets the first time the project is opened.
+1. BCI Input Layer
+2. Cognitive Processing Layer
+3. Communication Layer
+4. Unity Control Layer
+5. Simulation and Visualization Layer
 
-## UDP Communication
+### Architecture Diagram
 
-The project contains a `UDP_receiver` script.
+```mermaid
+flowchart TD
+    A["Brain Activity / EEG Input"]
+    B["BCI Signal Processing"]
+    C["Cognitive Intent Recognition"]
+    D["Movement Command Generation"]
+    E["UDP Communication"]
+    F["Unity UDP Receiver"]
+    G["Command Processing"]
+    H["Wheelchair Controller"]
+    I["3D Wheelchair Simulation"]
 
-To use the UDP functionality:
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+```
 
-1. Inspect the `UDP_receiver` script to confirm its listening IP address, port, and expected message format.
-2. Configure the external sender to use the same settings.
-3. Start the sender and run the Unity scene.
-4. Check the Unity Console for receiver or communication errors.
+*Note: This represents the intended system architecture. Actual BCI hardware and signal-processing implementation should be documented according to the modules used in the project.*
 
-**Note:** The receiver's exact IP, port, message format, and required external software are not specified in this README. Confirm these details from the script before running an external sender.
+## 🔄 System Workflow
 
-## Repository Notes
+1. The BCI system acquires brain activity.
+2. The acquired signals are processed.
+3. Cognitive intent is identified.
+4. A corresponding wheelchair movement command is generated.
+5. The command is transmitted using UDP.
+6. Unity receives the command through the UDP receiver.
+7. The wheelchair controller processes the command.
+8. The virtual wheelchair responds inside the Unity environment.
 
-Unity-generated folders and temporary files are excluded through `.gitignore`, including:
+### Example Commands
 
-- `Library/`
-- `Temp/`
-- `Obj/`
-- `Logs/`
-- `UserSettings/`
-- Build output folders
+| Command | Expected Action |
+|---|---|
+| Forward | Move forward |
+| Backward | Move backward |
+| Left | Turn left |
+| Right | Turn right |
+| Stop | Stop movement |
 
-The important project folders, including `Assets/`, `Packages/`, and `ProjectSettings/`, should be committed to version control.
+## ⚙️ Technologies Used
 
-## Demo
+| Technology | Purpose |
+|---|---|
+| Unity 6 | 3D simulation |
+| C# | Unity scripting |
+| UDP | Communication protocol |
+| Unity Input System | Input management |
+| URP | Rendering pipeline |
+| BCI / EEG | Cognitive input integration |
 
+## 🎮 Unity Environment
+
+The project contains a 3D wheelchair scene developed in Unity.
+
+Important components include:
+
+- `SampleScene` – Main Unity scene.
+- `WheelchairRoot` – Root object of the wheelchair model.
+- `UDP_receiver` – UDP communication component.
+- `Assets/wheelchair` – Wheelchair-related assets.
+- `Assets/Scenes` – Unity scenes.
+- `Assets/Settings` – Project settings assets.
+
+## 🌐 UDP Communication
+
+UDP is used to transfer movement commands from an external application to Unity.
+
+### Communication Architecture
+
+```text
+External BCI Application
+          |
+          v
+    UDP Sender
+          |
+          v
+    UDP Network
+          |
+          v
+  Unity UDP Receiver
+          |
+          v
+ Command Interpretation
+          |
+          v
+ Wheelchair Controller
+          |
+          v
+ 3D Wheelchair Simulation
+```
+
+The project contains a `UDP_receiver` script responsible for receiving external UDP messages.
+
+The following details should be verified in the script before configuring an external sender:
+
+- Listening IP address
+- UDP port
+- Message format
+- Command interpretation
+- Movement mapping
+
+## 💻 Development Environment
+
+- Game Engine: Unity 6
+- Unity Version: 6000.0.28f1
+- Programming Language: C#
+- Render Pipeline: Universal Render Pipeline (URP)
+- Main Scene: SampleScene
+- Communication: UDP
+
+## 📁 Project Structure
+
+```text
+Automated-Wheelchair/
+│
+├── Assets/
+│   ├── Scenes/
+│   ├── Settings/
+│   ├── TutorialInfo/
+│   └── wheelchair/
+│
+├── Packages/
+│
+├── ProjectSettings/
+│
+├── UDP_receiver
+│
+├── demo.mp4
+│
+├── .gitignore
+│
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Unity Hub
+- Unity 6
+- Git (optional)
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/SakshamBansal753/Automated-Wheelchair.git
+```
+
+### 2. Open Unity Hub
+
+- Launch Unity Hub.
+- Click Add Project.
+- Select the cloned repository.
+
+### 3. Open the Project
+
+Open the project using Unity version `6000.0.28f1`.
+
+### 4. Open Main Scene
+
+Navigate to:
+
+```text
+Assets/Scenes/SampleScene
+```
+
+Open the scene.
+
+### 5. Run Simulation
+
+Press the Play button in the Unity Editor.
+
+### 6. Configure UDP Communication
+
+Inspect the `UDP_receiver` script and configure the external sender with the same IP address, port, and message format.
+
+## 🎥 Project Demo
+
+Watch the wheelchair simulation:
 <img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/first%20unity.png"/>
 <img src="https://github.com/ansh-shrivastava/Automated-Wheelchair/blob/main/Screenshot%202024-10-09%20002138.png">
+[▶ Watch Project Demo](https://raw.githubusercontent.com/SakshamBansal753/Automated-Wheelchair/main/demo.mp4)
 
+## 🔮 Future Improvements
 
-[Click here to watch the wheelchair simulation](https://raw.githubusercontent.com/SakshamBansal753/Automated-Wheelchair/main/demo.mp4)
+- Real-time EEG headset integration.
+- Machine learning-based cognitive intent recognition.
+- Improved wheelchair movement control.
+- Real-time BCI-to-Unity communication.
+- Obstacle detection and avoidance.
+- Intelligent navigation and path planning.
+- Emergency stop functionality.
+- Testing with physical wheelchair hardware.
 
+## 🌍 Applications
 
-## License
+- Assistive mobility systems.
+- Brain-Computer Interface research.
+- Rehabilitation engineering.
+- Cognitive computing.
+- Human-computer interaction.
+- Intelligent wheelchair development.
 
-No license has been specified yet. Unless a license is added, the repository's code is not automatically granted permission for reuse.
+## ⚠️ Limitations and Safety
+
+This project is a simulation-oriented development effort.
+
+The simulation is not a certified medical device and should not be used to control a physical wheelchair without extensive safety testing, validation, and appropriate hardware safeguards.
+
+## 📜 License
+
+No license has been specified yet. All rights to the project remain with their respective owners unless a license is added.
+
+---
+
+**Project Domain:** Brain-Computer Interface | Cognitive Computing | Assistive Technology | Unity 3D
+
+*Exploring intelligent mobility through the integration of neuroscience and simulation.*
